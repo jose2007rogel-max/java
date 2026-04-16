@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manejo de Parámetros y Primos</title>
+</head>
+<body>
+    <h1>Manejo de parámetros y Primos</h1>
+    
+   
+    <form onsubmit="procesarTodo(event)">
+        <div>
+            <label>Nombre:</label>
+            <input type="text" id="nombre" required>
+        </div>
+        <div>
+            <label>Apellido:</label>
+            <input type="text" id="ap" required>
+        </div>
+        <div>
+            <label>Inicio:</label>
+            <input type="number" id="inicio" required>
+        </div>
+        <div>
+            <label>Fin:</label>
+            <input type="number" id="fin" required>
+        </div>
+        <br>
+        <button type="submit">Mostrar Todo</button>
+    </form>
+    <div id="mostrar" style="margin-top: 20px;"></div>
+
+    <script src="js/funciones.js"></script>
+</body>
+</html>
